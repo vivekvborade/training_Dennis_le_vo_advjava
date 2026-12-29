@@ -1,0 +1,7 @@
+INSERT INTO customers (customerId, name)
+VALUES
+    (1, 'Dennis'),
+    (2, 'Den'),
+    (3, 'Nis'),
+    (4, 'Ned'),
+    (5, 'Sin');

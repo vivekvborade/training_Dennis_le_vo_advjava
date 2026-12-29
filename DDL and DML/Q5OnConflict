@@ -1,0 +1,4 @@
+INSERT INTO products (productid, item, price, category)
+VALUES (1, 'ice cream', 10, 'food')
+ON CONFLICT (productid)
+DO UPDATE SET price = EXCLUDED.price

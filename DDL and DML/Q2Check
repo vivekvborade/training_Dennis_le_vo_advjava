@@ -1,0 +1,6 @@
+CREATE TABLE products (
+    productId INT PRIMARY KEY,
+    item VARCHAR(20),
+    price INT CHECK (price > 0),
+    category VARCHAR(20)
+);

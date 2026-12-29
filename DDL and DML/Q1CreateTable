@@ -1,0 +1,9 @@
+CREATE TABLE customers (
+    customerId INT PRIMARY KEY,
+    name VARCHAR(20)
+);
+
+CREATE TABLE orders (
+    orderId INT PRIMARY KEY,
+    customerId INT REFERENCES customers (customerId),
+    orderDate DATE DEFAULT CURRENT_DATE);
